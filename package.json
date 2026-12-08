@@ -1,0 +1,21 @@
+{
+  "name": "usadba-crm",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Дипломный проект: CRM и бизнес-учёт для агроусадьбы",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "typescript": "^5"
+  }
+}
