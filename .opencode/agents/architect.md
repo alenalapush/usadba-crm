@@ -3,10 +3,10 @@ description: Архитектор. Отвечает за границы моду
 mode: subagent
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: edit
-    resource: "docs/adr/**"
+    resource: 'docs/adr/**'
     effect: allow
 steps: 20
 ---

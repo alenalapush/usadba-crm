@@ -12,15 +12,15 @@ npm workspaces. Отклонения — только через ADR.
 
 ## Куда класть файлы
 
-| Что | Куда |
-|---|---|
-| Backend-модуль | `apps/api/src/modules/<module>/` |
-| Схема БД | `apps/api/prisma/schema.prisma` |
-| Общие типы и Zod | `packages/contracts/src/` |
-| Frontend-слайс | `apps/web/src/<layer>/<slice>/` |
-| Решение | `docs/adr/NNNN-*.md` |
-| Требование | `docs/spec/<feature>.md` |
-| Диаграмма | `UML/NN-*.puml` |
+| Что              | Куда                             |
+| ---------------- | -------------------------------- |
+| Backend-модуль   | `apps/api/src/modules/<module>/` |
+| Схема БД         | `apps/api/prisma/schema.prisma`  |
+| Общие типы и Zod | `packages/contracts/src/`        |
+| Frontend-слайс   | `apps/web/src/<layer>/<slice>/`  |
+| Решение          | `docs/adr/NNNN-*.md`             |
+| Требование       | `docs/spec/<feature>.md`         |
+| Диаграмма        | `UML/NN-*.puml`                  |
 
 В корень новые файлы не класть.
 

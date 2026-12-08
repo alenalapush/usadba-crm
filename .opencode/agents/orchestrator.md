@@ -3,13 +3,13 @@ description: Техлид дипломного проекта. Декомпоз�
 mode: primary
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: edit
-    resource: "docs/**"
+    resource: 'docs/**'
     effect: allow
   - action: subagent
-    resource: "*"
+    resource: '*'
     effect: allow
 steps: 40
 ---

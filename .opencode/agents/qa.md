@@ -3,19 +3,19 @@ description: QA-инженер. Тест-планы, unit- и e2e-тесты, г
 mode: subagent
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: edit
-    resource: "**/*.test.ts"
+    resource: '**/*.test.ts'
     effect: allow
   - action: edit
-    resource: "**/*.spec.ts"
+    resource: '**/*.spec.ts'
     effect: allow
   - action: edit
-    resource: "e2e/**"
+    resource: 'e2e/**'
     effect: allow
   - action: edit
-    resource: "docs/testing/**"
+    resource: 'docs/testing/**'
     effect: allow
 steps: 25
 ---

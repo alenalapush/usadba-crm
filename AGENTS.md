@@ -28,13 +28,15 @@ UML/                  PlantUML-диаграммы
 Сейчас работают:
 
 - `npm install` — установить зависимости;
-- `npm run typecheck` — проверка типов.
+- `npm run typecheck` — проверка типов;
+- `npm run lint` / `npm run lint:fix` — ESLint;
+- `npm run format` / `npm run format:check` — Prettier.
 
 Появятся вместе с модулями (не выдумывать раньше времени):
 
 - `npm run dev` — api + web;
 - `npm run test` — Vitest;
-- `npm run lint` / `npm run lint:fsd` — ESLint и границы FSD.
+- `npm run lint:fsd` — границы FSD.
 
 ## Принципы
 

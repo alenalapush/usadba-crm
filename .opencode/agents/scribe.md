@@ -3,13 +3,13 @@ description: Технический писатель. Пояснительная
 mode: subagent
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: edit
-    resource: "docs/**"
+    resource: 'docs/**'
     effect: allow
   - action: edit
-    resource: "UML/**"
+    resource: 'UML/**'
     effect: allow
 steps: 25
 ---

@@ -3,22 +3,22 @@ description: DevOps-инженер. Docker, CI, переменные окруж�
 mode: subagent
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: edit
-    resource: "Dockerfile"
+    resource: 'Dockerfile'
     effect: allow
   - action: edit
-    resource: "docker-compose*.yml"
+    resource: 'docker-compose*.yml'
     effect: allow
   - action: edit
-    resource: ".github/**"
+    resource: '.github/**'
     effect: allow
   - action: edit
-    resource: ".env.example"
+    resource: '.env.example'
     effect: allow
   - action: edit
-    resource: "scripts/**"
+    resource: 'scripts/**'
     effect: allow
 steps: 20
 ---

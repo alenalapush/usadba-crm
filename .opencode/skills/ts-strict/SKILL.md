@@ -16,7 +16,7 @@ description: Правила строгой типизации — запрет a
 ## Единственный источник типов
 
 ```ts
-export const createBookingSchema = z.object({ /* ... */ });
+export const createBookingSchema = z.object({/* ... */});
 export type CreateBookingInput = z.infer<typeof createBookingSchema>;
 ```
 

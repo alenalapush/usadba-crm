@@ -13,16 +13,16 @@
 
 ## Стек
 
-| Слой | Технология |
-|---|---|
-| Язык | TypeScript (strict) |
-| Backend | Node.js + Express |
-| БД | PostgreSQL + Prisma |
-| Frontend | React + Vite |
+| Слой               | Технология                  |
+| ------------------ | --------------------------- |
+| Язык               | TypeScript (strict)         |
+| Backend            | Node.js + Express           |
+| БД                 | PostgreSQL + Prisma         |
+| Frontend           | React + Vite                |
 | Архитектура фронта | Feature-Sliced Design (FSD) |
-| Репозиторий | npm workspaces (монорепо) |
-| Тесты | Vitest + Playwright |
-| Инфраструктура | Docker Compose |
+| Репозиторий        | npm workspaces (монорепо)   |
+| Тесты              | Vitest + Playwright         |
+| Инфраструктура     | Docker Compose              |
 
 ## Структура
 

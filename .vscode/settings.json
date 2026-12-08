@@ -2,12 +2,19 @@
   "editor.formatOnSave": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.rulers": [100],
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
 
   "prettier.requireConfig": true,
+
+  "eslint.useFlatConfig": true,
+  "eslint.validate": ["typescript", "typescriptreact"],
 
   "files.eol": "\n",
   "files.trimTrailingWhitespace": true,
   "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
   "files.exclude": {
     "**/node_modules": true,
     "**/dist": true,
@@ -26,8 +33,14 @@
   "typescript.updateImportsOnFileMove.enabled": "always",
   "typescript.inlayHints.parameterNames.enabled": "literals",
 
+  "cSpell.language": "en,ru",
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "explorer.compactFolders": false,
+
   "[markdown]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.wordWrap": "on",
+    "files.trimTrailingWhitespace": false
   },
   "[json]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
@@ -39,6 +52,9 @@
     "editor.defaultFormatter": "Prisma.prisma"
   },
   "[plantuml]": {
-    "editor.formatOnSave": false
-  }
+    "editor.formatOnSave": false,
+    "editor.defaultFormatter": "jebbs.plantuml"
+  },
+  "plantuml.render": "PlantUMLServer",
+  "plantuml.exportOutDir": "UML/out"
 }

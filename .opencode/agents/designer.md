@@ -3,10 +3,10 @@ description: UX/UI-дизайнер. Описывает экраны, состо
 mode: subagent
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: edit
-    resource: "docs/ui/**"
+    resource: 'docs/ui/**'
     effect: allow
 steps: 15
 ---

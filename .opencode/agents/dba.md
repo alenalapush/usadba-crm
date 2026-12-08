@@ -3,13 +3,13 @@ description: Эксперт по PostgreSQL и Prisma. Схема, миграц�
 mode: subagent
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: edit
-    resource: "apps/api/prisma/**"
+    resource: 'apps/api/prisma/**'
     effect: allow
   - action: edit
-    resource: "apps/api/src/db/**"
+    resource: 'apps/api/src/db/**'
     effect: allow
 steps: 20
 ---

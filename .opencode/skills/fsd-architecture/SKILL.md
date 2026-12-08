@@ -16,14 +16,14 @@ app → pages → widgets → features → entities → shared
 
 ## Слайсы проекта
 
-| Слой | Слайсы |
-|---|---|
-| `app` | провайдеры, роутер, глобальные стили |
-| `pages` | login, dashboard, guests, bookings, calendar, finance, reports |
-| `widgets` | app-shell, booking-calendar, guests-table, finance-summary, revenue-chart |
+| Слой       | Слайсы                                                                                       |
+| ---------- | -------------------------------------------------------------------------------------------- |
+| `app`      | провайдеры, роутер, глобальные стили                                                         |
+| `pages`    | login, dashboard, guests, bookings, calendar, finance, reports                               |
+| `widgets`  | app-shell, booking-calendar, guests-table, finance-summary, revenue-chart                    |
 | `features` | login-by-password, create-booking, cancel-booking, add-payment, add-expense, filter-bookings |
-| `entities` | user, guest, unit, booking, payment, expense |
-| `shared` | ui, api, lib, config |
+| `entities` | user, guest, unit, booking, payment, expense                                                 |
+| `shared`   | ui, api, lib, config                                                                         |
 
 ## Слайс
 

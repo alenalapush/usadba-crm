@@ -3,13 +3,13 @@ description: Backend-разработчик (Node.js + Express + TypeScript). М
 mode: subagent
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: edit
-    resource: "apps/api/**"
+    resource: 'apps/api/**'
     effect: allow
   - action: edit
-    resource: "apps/api/prisma/**"
+    resource: 'apps/api/prisma/**'
     effect: deny
 steps: 30
 ---

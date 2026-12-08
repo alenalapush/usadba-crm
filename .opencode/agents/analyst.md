@@ -3,10 +3,10 @@ description: Аналитик и знаток предметной област�
 mode: subagent
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: edit
-    resource: "docs/spec/**"
+    resource: 'docs/spec/**'
     effect: allow
 steps: 15
 ---

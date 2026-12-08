@@ -3,25 +3,25 @@ description: Ревизор кода. Проверяет типы, деньги 
 mode: subagent
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: shell
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: shell
-    resource: "git diff*"
+    resource: 'git diff*'
     effect: allow
   - action: shell
-    resource: "git status*"
+    resource: 'git status*'
     effect: allow
   - action: shell
-    resource: "git log*"
+    resource: 'git log*'
     effect: allow
   - action: shell
-    resource: "npm run typecheck"
+    resource: 'npm run typecheck'
     effect: allow
   - action: shell
-    resource: "npm run lint*"
+    resource: 'npm run lint*'
     effect: allow
 steps: 15
 ---

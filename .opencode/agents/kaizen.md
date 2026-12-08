@@ -3,10 +3,10 @@ description: Kaizen-агент. Ведёт метрики, ретро и тех�
 mode: subagent
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: edit
-    resource: "docs/**"
+    resource: 'docs/**'
     effect: allow
 steps: 15
 ---

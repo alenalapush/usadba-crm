@@ -3,10 +3,10 @@ description: Frontend-разработчик (React + TypeScript + Feature-Slice
 mode: subagent
 permissions:
   - action: edit
-    resource: "*"
+    resource: '*'
     effect: deny
   - action: edit
-    resource: "apps/web/**"
+    resource: 'apps/web/**'
     effect: allow
 steps: 30
 ---
